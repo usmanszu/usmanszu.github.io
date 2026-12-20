@@ -4,3 +4,6 @@
 
 /* Journal indicators: understated and consistently grouped */
 .journal-metrics{font-size:12px!important;color:#557184!important;background:#f4f7fa;border-left:2px solid #bdcedb;padding:5px 10px;margin-top:8px!important;line-height:1.7!important}.journal-metrics span{color:#adb9c3;padding:0 3px}.metrics-note{font-size:12px;color:#788590;margin:0 0 7px;font-style:italic}
+
+/* Peer review status distinctions */
+.paper-year .status.major-revision{background:#edf1ff;color:#435b9b}
